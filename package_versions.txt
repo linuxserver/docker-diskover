@@ -120,7 +120,7 @@ python3                      3.14.11-r0        apk
 python3-ndbm                 3.14.11-r0        apk                            
 python3-pyc                  3.14.11-r0        apk                            
 python3-pycache-pyc0         3.14.11-r0        apk                            
-pyyaml                       6.0.4             python                         
+pyyaml                       6.0.5             python                         
 react/promise                v2.8.0            php-composer                   
 readline                     8.3.3-r1          apk                            
 requests                     2.27.1            python                         
@@ -128,7 +128,7 @@ scanelf                      1.3.9-r1          apk
 setuptools                   75.6.0            python                         
 shadow                       4.20.4-r0         apk                            
 skalibs-libs                 2.15.0.0-r0       apk                            
-sqlite-libs                  3.54.1-r0         apk                            
+sqlite-libs                  3.54.1-r1         apk                            
 ssl_client                   1.37.0-r32        apk                            
 tomli                        2.0.1             python                         
 typeguard                    4.3.0             python                         
